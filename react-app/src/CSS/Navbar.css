@@ -1,0 +1,49 @@
+/* src/CSS/Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #6c5ce7, #00cec9);
+  padding: 12px 24px;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.navbar-links a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #ffeaa7;
+}
+
+.navbar-user {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+/* Navbar.css */
+
+.navbar-links {
+  display: flex;
+  gap: 20px; /* add spacing between links */
+}
+
+.nav-link {
+  cursor: pointer;
+  text-decoration: none;
+  color: #fff; /* or your preferred color */
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
